@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sirasitragtong-cmd.github.io/smartmoney-pro/sitemap.xml
+Sitemap: https://smartmoney-pro.pages.dev/sitemap.xml
